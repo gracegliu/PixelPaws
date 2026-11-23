@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+**Hardware**
+
+- `Top_of_filming_box_LED_8cm_from_bottom.stl` is now a single solid that passes a manifold check. In the previous file some pieces of the LED shelf touched only along their edges, which some slicers flag as non-manifold or floating. Same outer dimensions, shelf position and LED channel.
+- The same top now has a 7 mm wire hole through the wall at the end of one LED shelf, for threading the strip leads.
+
 ## 0.9.0 (2026-09-25)
 
 First public release, with the bioRxiv preprint.

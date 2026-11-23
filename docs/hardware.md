@@ -58,10 +58,10 @@ The filming box consists of 3D-printed parts. STL files are in [`hardware/stl/`]
 | File | Description |
 | --- | --- |
 | `Bottom_Chamber_with_Camera_holder.stl` | Lower chamber housing the camera module and LED strips |
-| `Top_of_filming_box_LED_8cm_from_bottom.stl` | Top lid of the filming enclosure with integrated LED mount positioned 8 cm from the bottom. **Current recommended top** |
+| `Top_of_filming_box_LED_8cm_from_bottom.stl` | Top lid of the filming enclosure with integrated LED mount positioned 8 cm from the bottom, and a 7 mm hole through the wall at the end of one LED shelf for threading the strip leads. **Current recommended top** |
 | `Mouse_box_top.stl` | Top of the mouse chamber (3D-printed replacement for the acrylic panel top) |
 
-> **Recommended print settings:** Use eSUN PLA+ 1.75 mm Black filament · 0.2 mm layer height · 20–30% infill · Supports as needed for camera holder geometry.
+> **Recommended print settings:** Use eSUN PLA+ 1.75 mm Black filament · 0.2 mm layer height · 20–30% infill · Supports as needed for camera holder geometry. Print the filming box top upright (acrylic lip facing up), with supports under the LED shelf.
 
 > **Filament:** [eSUN PLA+ 1.75 mm Black, Amazon](https://www.amazon.com/eSUN-1-75mm-Printer-Filament-2-2lbs/dp/B01EKEMDA6/)
 
