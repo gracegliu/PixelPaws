@@ -6,6 +6,7 @@
 
 - `Top_of_filming_box_LED_8cm_from_bottom.stl` is now a single solid that passes a manifold check. In the previous file some pieces of the LED shelf touched only along their edges, which some slicers flag as non-manifold or floating. Same outer dimensions, shelf position and LED channel.
 - The same top now has a 7 mm wire hole through the wall at the end of one LED shelf, for threading the strip leads.
+- The LED shelf on that top now sits on a 45° fill, so it prints upright without supports. The only overhang left is the top of the wire hole, which bridges. Same outer dimensions and LED channel.
 
 ## 0.9.0 (2026-09-25)
 
