@@ -1,9 +1,10 @@
-// This controls pin alternation with a filter for 
-const uint8_t  STROBE_PIN    = 2;
-const uint8_t  EVERY_PIN     = 9;      // every frame
-const uint8_t  ALTERNATE_PIN = 10;     // every other frame
-const uint16_t CONFIRM_US    = 40;    // must be well under your shortest real LOW or HIGH time
-const uint32_t MAX_ON_US     = 2000;     // per-pulse failsafe
+// Arduino Micro Script
+// This controls pin alternation with a filter for noisy input
+const uint8_t  STROBE_PIN    = 2;      // input from camera strobe pin
+const uint8_t  EVERY_PIN     = 9;      // output: turns on lights every frame
+const uint8_t  ALTERNATE_PIN = 10;     // output: turns on lights every other frame
+const uint16_t CONFIRM_US    = 40;     // noise gate: must be well under your shortest real LOW or HIGH time
+const uint32_t MAX_ON_US     = 2000;   // max on: per-pulse failsafe
 
 volatile bool     alt       = false;
 volatile bool     armed     = true;    // true = waiting for a real falling edge
